@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/
+work/
+recomputed/
+*.bdf
+*.edf
+*.npz
+*.zip
+*.log
+.DS_Store
+.ruff_cache/

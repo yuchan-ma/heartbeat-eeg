@@ -1,0 +1,23 @@
+           Mixed Linear Model Regression Results
+============================================================
+Model:             MixedLM  Dependent Variable:  hep        
+No. Observations:  16813    Method:              REML       
+No. Groups:        40       Scale:               11.0075    
+Min. group size:   304      Log-Likelihood:      -44078.0411
+Max. group size:   538      Converged:           Yes        
+Mean group size:   420.3                                    
+------------------------------------------------------------
+                  Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------
+Intercept          0.107    0.080  1.330 0.183 -0.050  0.264
+heart             -0.002    0.058 -0.040 0.968 -0.116  0.111
+rr                -0.063    0.038 -1.669 0.095 -0.138  0.011
+heart:rr           0.048    0.052  0.928 0.353 -0.053  0.149
+ecg                0.038    0.026  1.486 0.137 -0.012  0.089
+block             -0.100    0.026 -3.821 0.000 -0.151 -0.049
+Group Var          0.204    0.020                           
+Group x heart Cov -0.021    0.011                           
+heart Var          0.029    0.010                           
+============================================================
+
+Random intercept and attention slope. Check boundary estimates before interpretation.
